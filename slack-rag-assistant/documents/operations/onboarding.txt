@@ -1,0 +1,27 @@
+Employee Onboarding Guide
+
+Week 1: Getting Started
+Day 1: Collect your laptop and access badge from reception.
+Complete the IT setup checklist emailed to your personal email before joining.
+Attend the company orientation session at 10am in Room A.
+
+IT Setup Checklist
+Set up your company email at mail.company.com.
+Connect to the VPN using instructions in the IT Support Guide.
+Install required software from the IT portal: Slack, Zoom, Microsoft Office.
+Enable MFA on your account at https://mfa.company.com.
+
+HR Checklist
+Submit your bank details to payroll@company.com by end of day 1.
+Complete compliance training modules in the LMS within your first week.
+Schedule a 1-on-1 with your manager in your first 3 days.
+
+Access and Systems
+Your manager will submit a systems access request before you join.
+Standard access is provisioned within 24 hours.
+For additional access requests contact helpdesk@company.com.
+
+Buddy Program
+You will be assigned an onboarding buddy from your team.
+Your buddy will help you navigate day-to-day and answer informal questions.
+Reach out to hr@company.com if you have not been assigned a buddy by day 2.

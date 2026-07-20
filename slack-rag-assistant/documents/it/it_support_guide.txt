@@ -1,0 +1,43 @@
+IT Support Guide
+
+Password Reset
+To reset your password go to the IT portal at https://itportal.company.com.
+Click on Forgot Password and enter your employee email.
+You will receive a reset link within 5 minutes.
+If you do not receive the email check your spam folder.
+For urgent issues contact IT helpdesk at extension 1234.
+
+VPN Setup
+To set up VPN on Windows:
+1. Download the VPN client from the IT portal
+2. Install the client and restart your computer
+3. Open the VPN client and enter server: vpn.company.com
+4. Use your employee ID and password to connect
+5. Contact IT if you see error code VPN-401
+
+Software Installation
+All software must be approved by IT before installation.
+Submit a software request at https://itportal.company.com/software
+Approval takes 1-2 business days.
+Emergency requests can be escalated to your IT manager.
+
+Hardware Issues
+For hardware problems like broken screens or keyboards:
+1. Submit a ticket at https://itportal.company.com/hardware
+2. Include your employee ID and location
+3. IT will contact you within 4 business hours
+4. For urgent issues call IT helpdesk at extension 1234
+
+Email Configuration
+Company email is hosted on Microsoft 365.
+To set up email on mobile:
+1. Download Microsoft Outlook app
+2. Enter your company email address
+3. Use your network password
+4. Enable MFA when prompted
+
+Data Security
+Never share your password with anyone including IT staff.
+IT will never ask for your password via email or phone.
+Report suspicious emails to security@company.com
+All company data must be stored on approved cloud storage only.

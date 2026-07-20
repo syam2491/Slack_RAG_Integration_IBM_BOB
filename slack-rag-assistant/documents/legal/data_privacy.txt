@@ -1,0 +1,21 @@
+Data Privacy Policy
+
+Data Collection
+The company collects only data necessary for business operations.
+Personal employee data is stored securely and accessed only by authorized personnel.
+Customer data is governed by the Data Processing Agreement signed at onboarding.
+
+Data Handling
+All sensitive data must be encrypted at rest and in transit.
+Do not store personal data on personal devices or unapproved cloud storage.
+Use only approved tools listed on the IT approved software list.
+
+Data Breach Response
+Report any suspected data breach immediately to security@company.com.
+The security team will assess and contain the breach within 1 hour.
+Regulatory notification will be made within 72 hours if required by law.
+
+Employee Rights
+Employees may request access to their personal data held by the company.
+Submit data access requests to privacy@company.com.
+Requests will be fulfilled within 30 days.

@@ -1,0 +1,22 @@
+Expense Policy
+
+Reimbursable Expenses
+Business travel, client entertainment, and work-related purchases are reimbursable.
+All expenses must have a receipt and be submitted within 30 days of the expense date.
+Submit claims via the finance portal at https://finance.company.com/expenses.
+
+Approval Limits
+Up to USD 500: Approved by direct manager.
+USD 500 to USD 2000: Approved by department head.
+Over USD 2000: Requires VP approval.
+
+Travel Policy
+Book flights and hotels through the approved travel portal.
+Economy class for flights under 6 hours. Business class allowed for flights over 6 hours.
+Hotel stays should not exceed the city rate cap. Check the travel policy document for caps.
+Meals while traveling: up to USD 75 per day with receipts.
+
+Non-Reimbursable Expenses
+Alcohol purchased separately from a business meal.
+Personal entertainment, fines, or traffic violations.
+Upgrades not approved in advance.
